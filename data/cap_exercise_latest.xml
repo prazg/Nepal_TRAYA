@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-  <identifier>urn:traya:cap:exercise:scn-quake-coseismic-isolation:20261130T134211Z</identifier>
+  <identifier>urn:traya:cap:exercise:scn-quake-coseismic-isolation:20261207T132834Z</identifier>
   <sender>traya-exercise-sandbox@prazg.github.io</sender>
-  <sent>2026-11-30T19:27:11+05:45</sent>
+  <sent>2026-12-07T19:13:34+05:45</sent>
   <status>Exercise</status>
   <msgType>Alert</msgType>
   <source>Nepal TRĀYA 2.0 (data/cascades.json)</source>
@@ -21,8 +21,8 @@
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-11-30T19:27:11+05:45</effective>
-    <expires>2026-12-01T19:27:11+05:45</expires>
+    <effective>2026-12-07T19:13:34+05:45</effective>
+    <expires>2026-12-08T19:13:34+05:45</expires>
     <senderName>Nepal TRAYA Exercise Sandbox (Not Official Warning)</senderName>
     <headline>[EXERCISE] Coseismic Landslide &amp; Corridor Screening: Bhojpur, Dhankuta +8</headline>
     <description>EXERCISE DRAFT ONLY (NOT AN OFFICIAL WARNING). TRĀYA multi-hazard screening detected recent M &gt;= 4.5 seismicity near steep mountain corridors and high-hazard glacial lakes across Bhojpur, Dhankuta, Khotang, Okhaldhunga, Panchthar, Sankhuwasabha, Solukhumbu, Taplejung, Terhathum, Udayapur. Active seismic-coseismic screening cascade: 2 recent M&gt;=4.5 earthquake(s) (max M5.3) within 100 km of 247 high-hazard glacial lakes across Bhojpur, Dhankuta, Khotang, Okhaldhunga, Panchthar, Sankhuwasabha, Solukhumbu, Taplejung, Terhathum, Udayapur, exposing 435 corridor bridges and 294 potentially isolated settlements. Verify all seismic bulletins with DMG/NEMRC and NDRRMA.</description>
@@ -114,8 +114,8 @@
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-11-30T19:27:11+05:45</effective>
-    <expires>2026-12-01T19:27:11+05:45</expires>
+    <effective>2026-12-07T19:13:34+05:45</effective>
+    <expires>2026-12-08T19:13:34+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (आधिकारिक चेतावनी होइन)</senderName>
     <headline>[अभ्यास] भूकम्प-प्रेरित पहिरो र करिडोर निगरानी: भोजपुर, धनकुटा (+८)</headline>
     <description>यो अभ्यास मस्यौदा मात्र हो, आधिकारिक सरकारी चेतावनी होइन। त्राय बहु-प्रकोप स्क्रिनिङले भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर का पहाडी करिडोर र उच्च-जोखिम हिमताल नजिक हालैको भूकम्पीय गतिविधि पहिचान गरेको छ। कृपया राष्ट्रिय भूकम्प मापन केन्द्र (NEMRC) र NDRRMA को आधिकारिक सूचना अवश्य हेर्नुहोस्।</description>
@@ -207,8 +207,8 @@
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-11-30T19:27:11+05:45</effective>
-    <expires>2026-12-01T19:27:11+05:45</expires>
+    <effective>2026-12-07T19:13:34+05:45</effective>
+    <expires>2026-12-08T19:13:34+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (आधिकारिक चेतावनी नहि)</senderName>
     <headline>[अभ्यास] भूकम्प आ पहिरो निगरानी: भोजपुर, धनकुटा (+८)</headline>
     <description>ई अभ्यास मस्यौदा मात्र अछि, आधिकारिक सरकारी चेतावनी नहि अछि। त्राय जोखिम अवलोकन मे भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिला सभक पहाड़ी क्षेत्र आ हिमताल लग हालक भूकम्प दर्ज भेल अछि। आधिकारिक जानकारीक लेल राष्ट्रीय भूकम्प मापन केन्द्र आ NDRRMA केर सूचना अवश्य देखू।</description>
@@ -300,8 +300,8 @@
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-11-30T19:27:11+05:45</effective>
-    <expires>2026-12-01T19:27:11+05:45</expires>
+    <effective>2026-12-07T19:13:34+05:45</effective>
+    <expires>2026-12-08T19:13:34+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (सरकारी चेतावनी ना ह)</senderName>
     <headline>[अभ्यास] भूकम्प आ पहिरो निगरानी: भोजपुर, धनकुटा (+८)</headline>
     <description>ई खाली अभ्यास संदेश ह, आधिकारिक सरकारी चेतावनी ना ह। त्राय जोखिम जांच में भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिला सब के पहाड़ी इलाका आ हिमताल लगे हाल में भूकम्प दर्ज भइल बा। आधिकारिक जानकारी खातिर राष्ट्रीय भूकम्प मापन केन्द्र आ NDRRMA के सूचना जरूर देखीं।</description>
@@ -393,8 +393,8 @@
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-11-30T19:27:11+05:45</effective>
-    <expires>2026-12-01T19:27:11+05:45</expires>
+    <effective>2026-12-07T19:13:34+05:45</effective>
+    <expires>2026-12-08T19:13:34+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (सरकारी चेतावनी नाइ हो)</senderName>
     <headline>[अभ्यास] भुइँचाल व पहिरो निगरानी: भोजपुर, धनकुटा (+८)</headline>
     <description>यी केवल अभ्यास सन्देश हो, सरकारी चेतावनी नाइ हो। त्राय जोखिम जाँचमे भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिल्लामनक पहाडी क्षेत्र व हिमताल लग्गे हाल भुइँचाल अभिलेख हुइल बा। सरकारी जानकारीक लाग राष्ट्रिय भूकम्प मापन केन्द्र व NDRRMA के सूचना जरुर हेरू।</description>
@@ -486,8 +486,8 @@
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-11-30T19:27:11+05:45</effective>
-    <expires>2026-12-01T19:27:11+05:45</expires>
+    <effective>2026-12-07T19:13:34+05:45</effective>
+    <expires>2026-12-08T19:13:34+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (सरकारी चेतावनी आहिन)</senderName>
     <headline>[अभ्यास] भूकम्प (सागुल) र पहिरो निगरानी: भोजपुर, धनकुटा (+८)</headline>
     <description>चु अभ्यास सन्देश जेन हिन्ना, सरकारी चेतावनी आहिन। त्राय जोखिम जाँचरि भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिल्लाकादेरि गाङ्ला ग्याम र हिमताल छ्यउरि हाल भूकम्प (सागुल) रेकर्ड ताबा मुला। सरकारी सूचनाला लागि राष्ट्रिय भूकम्प मापन केन्द्र र NDRRMA ला सूचना च्यागो।</description>
