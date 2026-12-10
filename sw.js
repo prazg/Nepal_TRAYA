@@ -10,7 +10,7 @@
  * - Cleans up obsolete cache versions atomically on activate.
  */
 
-const CACHE_NAME = 'traya-v2-shell-3';
+const CACHE_NAME = 'traya-v2-shell-4';
 const DATA_CACHE = 'traya-v2-data-2';
 const ACTIVE_CACHES = new Set([CACHE_NAME, DATA_CACHE]);
 
@@ -23,6 +23,8 @@ const SHELL_ASSETS = [
   './assets/i18n.js',
   './assets/pwa_reports.js',
   './assets/icon-traya.svg',
+  './assets/icon-192.png',
+  './assets/apple-touch-icon.png',
   './vendor/leaflet/leaflet.css',
   './vendor/leaflet/leaflet.js',
 ];
