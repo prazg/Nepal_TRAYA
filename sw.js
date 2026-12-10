@@ -6,11 +6,11 @@
  *   cross-origin map tiles, NASA GIBS WMTS, USGS, Open-Meteo, STAC, or GDACS).
  * - Pre-caches the static PWA shell for instant offline launch.
  * - Uses stale-while-revalidate for ./data/* and ./schemas/* payloads.
- * - Uses cache-first for static shell assets with offline navigation fallback.
+ * - Uses network-first for static shell assets with offline cache fallback so deploys update immediately.
  * - Cleans up obsolete cache versions atomically on activate.
  */
 
-const CACHE_NAME = 'traya-v2-shell-2';
+const CACHE_NAME = 'traya-v2-shell-3';
 const DATA_CACHE = 'traya-v2-data-2';
 const ACTIVE_CACHES = new Set([CACHE_NAME, DATA_CACHE]);
 
@@ -124,11 +124,8 @@ async function staleWhileRevalidate(request, event) {
   );
 }
 
-async function cacheFirstShell(request) {
+async function networkFirstShell(request) {
   const cache = await caches.open(CACHE_NAME);
-  const cached = await cache.match(request);
-  if (cached) return cached;
-
   try {
     const response = await fetch(request);
     if (isCacheableBasicResponse(response)) {
@@ -140,6 +137,8 @@ async function cacheFirstShell(request) {
     }
     return response;
   } catch {
+    const cached = await cache.match(request);
+    if (cached) return cached;
     if (request.mode === 'navigate') {
       const fallback = (await cache.match('./index.html')) || (await cache.match('./'));
       if (fallback) return fallback;
@@ -174,5 +173,5 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  event.respondWith(cacheFirstShell(request));
+  event.respondWith(networkFirstShell(request));
 });
