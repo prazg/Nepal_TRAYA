@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-  <identifier>urn:traya:cap:exercise:scn-quake-coseismic-isolation:20261207T132834Z</identifier>
+  <identifier>urn:traya:cap:exercise:scn-glof-infra-isolation:20261214T191731Z</identifier>
   <sender>traya-exercise-sandbox@prazg.github.io</sender>
-  <sent>2026-12-07T19:13:34+05:45</sent>
+  <sent>2026-12-15T01:02:31+05:45</sent>
   <status>Exercise</status>
   <msgType>Alert</msgType>
   <source>Nepal TRĀYA 2.0 (data/cascades.json)</source>
@@ -15,18 +15,18 @@
   <info>
     <language>en</language>
     <category>Geo</category>
-    <event>Earthquake &amp; Coseismic Slope-Hazard Screening (Exercise)</event>
+    <event>Glacial Lake Valley Stress &amp; Corridor Screening (Exercise)</event>
     <responseType>Monitor</responseType>
     <responseType>Prepare</responseType>
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-12-07T19:13:34+05:45</effective>
-    <expires>2026-12-08T19:13:34+05:45</expires>
+    <effective>2026-12-15T01:02:31+05:45</effective>
+    <expires>2026-12-16T01:02:31+05:45</expires>
     <senderName>Nepal TRAYA Exercise Sandbox (Not Official Warning)</senderName>
-    <headline>[EXERCISE] Coseismic Landslide &amp; Corridor Screening: Bhojpur, Dhankuta +8</headline>
-    <description>EXERCISE DRAFT ONLY (NOT AN OFFICIAL WARNING). TRĀYA multi-hazard screening detected recent M &gt;= 4.5 seismicity near steep mountain corridors and high-hazard glacial lakes across Bhojpur, Dhankuta, Khotang, Okhaldhunga, Panchthar, Sankhuwasabha, Solukhumbu, Taplejung, Terhathum, Udayapur. Active seismic-coseismic screening cascade: 2 recent M&gt;=4.5 earthquake(s) (max M5.3) within 100 km of 247 high-hazard glacial lakes across Bhojpur, Dhankuta, Khotang, Okhaldhunga, Panchthar, Sankhuwasabha, Solukhumbu, Taplejung, Terhathum, Udayapur, exposing 435 corridor bridges and 294 potentially isolated settlements. Verify all seismic bulletins with DMG/NEMRC and NDRRMA.</description>
-    <instruction>Stay clear of loose rock slopes, cracked hillsides, and narrow river gorges after shaking. Inspect access trails and bridges cautiously. For official Nepal bulletins and emergencies contact DHM 1155, NDRRMA/NEOC 1149, APF Rescue 1114, Nepal Police 100, or Ambulance 102.</instruction>
+    <headline>[EXERCISE] Glacial Lake Corridor Screening: Bhojpur, Khotang +7</headline>
+    <description>EXERCISE DRAFT ONLY (NOT AN OFFICIAL WARNING). TRĀYA screening highlights glacial lake susceptibility with thermal or seismic stress indicators along downstream valleys in Bhojpur, Khotang, Okhaldhunga, Panchthar, Sankhuwasabha, Solukhumbu, Taplejung, Terhathum, Udayapur. Active dynamic GLOF stress watch across Bhojpur, Khotang, Okhaldhunga, Panchthar, Sankhuwasabha, Solukhumbu, Taplejung, Terhathum, Udayapur: 0 warm rain-on-ice priority lake(s) and 6 priority/ice-cored lake(s) within 100 km of M&gt;=4.5 seismicity, with downstream screening exposure of 421 bridges, 165.0 MW hydropower, and 292 potentially isolated settlements. This is a screening watch, not a breach forecast.</description>
+    <instruction>Monitor official DHM river-level advisories along high-mountain valleys and know higher-ground evacuation routes away from riverbanks and bridges. For official updates and emergencies call DHM 1155, NDRRMA/NEOC 1149, APF Rescue 1114, Nepal Police 100, or Ambulance 102.</instruction>
     <web>https://prazg.github.io/Nepal_TRAYA/</web>
     <contact>Official Nepal Statutory Hotlines: DHM 1155 | NDRRMA/NEOC 1149 | APF Rescue 1114 | Nepal Police 100 | Ambulance 102</contact>
     <parameter>
@@ -47,11 +47,11 @@
     </parameter>
     <parameter>
       <valueName>traya_scenario_id</valueName>
-      <value>SCN-QUAKE-COSEISMIC-ISOLATION</value>
+      <value>SCN-GLOF-INFRA-ISOLATION</value>
     </parameter>
     <parameter>
       <valueName>sms_draft</valueName>
-      <value>[EXERCISE-NOT OFFICIAL] Quake-Slope Watch: Bhojpur, Dhankuta +8. Avoid steep slopes &amp; gorges. Official: 1155/1149/1114/100/102.</value>
+      <value>[EXERCISE-NOT OFFICIAL] GLOF Corridor Watch: Bhojpur, Khotang +7. Stay alert near glacial rivers. Official: 1155/1149/1114/100/102.</value>
     </parameter>
     <parameter>
       <valueName>sms_segments</valueName>
@@ -59,17 +59,13 @@
     </parameter>
     <parameter>
       <valueName>ivr_duration_sec</valueName>
-      <value>32.9</value>
+      <value>32.4</value>
     </parameter>
     <area>
-      <areaDesc>Nepal districts: Bhojpur, Dhankuta, Khotang, Okhaldhunga, Panchthar, Sankhuwasabha, Solukhumbu, Taplejung, Terhathum, Udayapur</areaDesc>
+      <areaDesc>Nepal districts: Bhojpur, Khotang, Okhaldhunga, Panchthar, Sankhuwasabha, Solukhumbu, Taplejung, Terhathum, Udayapur</areaDesc>
       <geocode>
         <valueName>NEPAL_DISTRICT</valueName>
         <value>Bhojpur</value>
-      </geocode>
-      <geocode>
-        <valueName>NEPAL_DISTRICT</valueName>
-        <value>Dhankuta</value>
       </geocode>
       <geocode>
         <valueName>NEPAL_DISTRICT</valueName>
@@ -108,18 +104,18 @@
   <info>
     <language>ne</language>
     <category>Geo</category>
-    <event>भूकम्प तथा भूकम्प-प्रेरित पहिरो स्क्रिनिङ (अभ्यास)</event>
+    <event>हिमताल करिडोर संवेदनशीलता तथा नदी निगरानी (अभ्यास)</event>
     <responseType>Monitor</responseType>
     <responseType>Prepare</responseType>
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-12-07T19:13:34+05:45</effective>
-    <expires>2026-12-08T19:13:34+05:45</expires>
+    <effective>2026-12-15T01:02:31+05:45</effective>
+    <expires>2026-12-16T01:02:31+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (आधिकारिक चेतावनी होइन)</senderName>
-    <headline>[अभ्यास] भूकम्प-प्रेरित पहिरो र करिडोर निगरानी: भोजपुर, धनकुटा (+८)</headline>
-    <description>यो अभ्यास मस्यौदा मात्र हो, आधिकारिक सरकारी चेतावनी होइन। त्राय बहु-प्रकोप स्क्रिनिङले भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर का पहाडी करिडोर र उच्च-जोखिम हिमताल नजिक हालैको भूकम्पीय गतिविधि पहिचान गरेको छ। कृपया राष्ट्रिय भूकम्प मापन केन्द्र (NEMRC) र NDRRMA को आधिकारिक सूचना अवश्य हेर्नुहोस्।</description>
-    <instruction>भूकम्पपछि चर्किएका भिराला जमिन, ढुङ्गा खस्ने पाखा र साँघुरा नदी किनारबाट सुरक्षित टाढा रहनुहोस्। सडक र पुल पार गर्नुअघि सावधानी अपनाउनुहोस्। आधिकारिक सूचना र आपतकालीन सहयोगका लागि DHM 1155, NEOC 1149, सशस्त्र प्रहरी उद्धार 1114, प्रहरी 100 वा एम्बुलेन्स 102 मा फोन गर्नुहोस्।</instruction>
+    <headline>[अभ्यास] हिमताल तथा नदी करिडोर निगरानी: भोजपुर, खोटाङ (+७)</headline>
+    <description>यो अभ्यास मस्यौदा मात्र हो, आधिकारिक सरकारी चेतावनी होइन। त्राय स्क्रिनिङले भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर का तल्लो तटीय उपत्यकामा हिमताल संवेदनशीलता र तापीय वा भूकम्पीय चाप देखाएको छ। यो हिमताल विस्फोटनको पूर्वानुमान होइन; आधिकारिक सूचनाका लागि DHM र NDRRMA सँग सम्पर्कमा रहनुहोस्।</description>
+    <instruction>हिमनदी किनार र पुल आसपासका बासिन्दाले अग्लो सुरक्षित स्थानको पहिचान गरी सचेत रहनुहोस् र नदीको बहाव अस्वाभाविक घटे वा बढेमा तुरुन्त माथिल्लो भागमा जानुहोस्। आधिकारिक सूचनाका लागि DHM 1155, NEOC 1149, सशस्त्र प्रहरी 1114, प्रहरी 100 वा एम्बुलेन्स 102 मा फोन गर्नुहोस्।</instruction>
     <web>https://prazg.github.io/Nepal_TRAYA/</web>
     <contact>Official Nepal Statutory Hotlines: DHM 1155 | NDRRMA/NEOC 1149 | APF Rescue 1114 | Nepal Police 100 | Ambulance 102</contact>
     <parameter>
@@ -140,11 +136,11 @@
     </parameter>
     <parameter>
       <valueName>traya_scenario_id</valueName>
-      <value>SCN-QUAKE-COSEISMIC-ISOLATION</value>
+      <value>SCN-GLOF-INFRA-ISOLATION</value>
     </parameter>
     <parameter>
       <valueName>sms_draft</valueName>
-      <value>[अभ्यास-आधिकारिक होइन] भोजपुर, धनकुटा (+८): भूकम्प-पहिरो निगरानी। भिरालो र नदी किनारबाट टाढा रहनुहोस्। सूचना: 1155/1149/1114/100/102</value>
+      <value>[अभ्यास-आधिकारिक होइन] भोजपुर, खोटाङ (+७): हिमताल करिडोर निगरानी। हिमनदी किनारमा सचेत रहनुहोस्। सूचना: 1155/1149/1114/100/102</value>
     </parameter>
     <parameter>
       <valueName>sms_segments</valueName>
@@ -152,17 +148,13 @@
     </parameter>
     <parameter>
       <valueName>ivr_duration_sec</valueName>
-      <value>32.8</value>
+      <value>30.9</value>
     </parameter>
     <area>
-      <areaDesc>नेपाल जिल्लाहरू: भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर</areaDesc>
+      <areaDesc>नेपाल जिल्लाहरू: भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर</areaDesc>
       <geocode>
         <valueName>NEPAL_DISTRICT</valueName>
         <value>Bhojpur</value>
-      </geocode>
-      <geocode>
-        <valueName>NEPAL_DISTRICT</valueName>
-        <value>Dhankuta</value>
       </geocode>
       <geocode>
         <valueName>NEPAL_DISTRICT</valueName>
@@ -201,18 +193,18 @@
   <info>
     <language>mai</language>
     <category>Geo</category>
-    <event>भूकम्प आ पहिरो जोखिम निगरानी (अभ्यास)</event>
+    <event>हिमताल आ नदी किनार निगरानी (अभ्यास)</event>
     <responseType>Monitor</responseType>
     <responseType>Prepare</responseType>
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-12-07T19:13:34+05:45</effective>
-    <expires>2026-12-08T19:13:34+05:45</expires>
+    <effective>2026-12-15T01:02:31+05:45</effective>
+    <expires>2026-12-16T01:02:31+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (आधिकारिक चेतावनी नहि)</senderName>
-    <headline>[अभ्यास] भूकम्प आ पहिरो निगरानी: भोजपुर, धनकुटा (+८)</headline>
-    <description>ई अभ्यास मस्यौदा मात्र अछि, आधिकारिक सरकारी चेतावनी नहि अछि। त्राय जोखिम अवलोकन मे भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिला सभक पहाड़ी क्षेत्र आ हिमताल लग हालक भूकम्प दर्ज भेल अछि। आधिकारिक जानकारीक लेल राष्ट्रीय भूकम्प मापन केन्द्र आ NDRRMA केर सूचना अवश्य देखू।</description>
-    <instruction>भूकम्पक बाद कमजोर पहाड़ी ढलान, पत्थर खसबाक स्थान आ नदी किनार सँ सुरक्षित दूर रहू। सड़क आ पुल पार करबाक समय विशेष सावधानी राखू। सरकारी सूचना आ आपतकालीन सहायताक लेल DHM 1155, NEOC 1149, सशस्त्र प्रहरी 1114, पुलिस 100 वा एम्बुलेन्स 102 पर फोन करू।</instruction>
+    <headline>[अभ्यास] हिमताल आ नदी करिडोर निगरानी: भोजपुर, खोटाङ (+७)</headline>
+    <description>ई अभ्यास मस्यौदा मात्र अछि, आधिकारिक सरकारी चेतावनी नहि अछि। त्राय स्क्रिनिङ मे भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिला सभक पहाड़ी नदी घाटी मे हिमताल संवेदनशीलता सूचक देखल गेल अछि। ई आधिकारिक बाढ़ि चेतावनी नहि अछि; सरकारी जानकारीक लेल DHM आ NDRRMA केर सूचना अवश्य देखू।</description>
+    <instruction>नदी किनार आ पुल लग रहनिहार लोकनि सुरक्षित ऊँच स्थानक जानकारी राखू आ नदीक जलस्तर पर ध्यान दिअ। आधिकारिक सूचना आ आपतकालीन सहायताक लेल DHM 1155, NEOC 1149, सशस्त्र प्रहरी 1114, पुलिस 100 वा एम्बुलेन्स 102 पर फोन करू।</instruction>
     <web>https://prazg.github.io/Nepal_TRAYA/</web>
     <contact>Official Nepal Statutory Hotlines: DHM 1155 | NDRRMA/NEOC 1149 | APF Rescue 1114 | Nepal Police 100 | Ambulance 102</contact>
     <parameter>
@@ -233,11 +225,11 @@
     </parameter>
     <parameter>
       <valueName>traya_scenario_id</valueName>
-      <value>SCN-QUAKE-COSEISMIC-ISOLATION</value>
+      <value>SCN-GLOF-INFRA-ISOLATION</value>
     </parameter>
     <parameter>
       <valueName>sms_draft</valueName>
-      <value>[अभ्यास-सरकारी नहि] भोजपुर, धनकुटा (+८): भूकम्प-पहिरो निगरानी। ढलान आ नदी किनार सँ दूर रहू। सूचना: 1155/1149/1114/100/102</value>
+      <value>[अभ्यास-सरकारी नहि] भोजपुर, खोटाङ (+७): हिमताल-नदी निगरानी। नदी किनार मे सचेत रहू। सूचना: 1155/1149/1114/100/102</value>
     </parameter>
     <parameter>
       <valueName>sms_segments</valueName>
@@ -245,17 +237,13 @@
     </parameter>
     <parameter>
       <valueName>ivr_duration_sec</valueName>
-      <value>32.8</value>
+      <value>32.3</value>
     </parameter>
     <area>
-      <areaDesc>नेपाल जिल्लाहरू: भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर</areaDesc>
+      <areaDesc>नेपाल जिल्लाहरू: भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर</areaDesc>
       <geocode>
         <valueName>NEPAL_DISTRICT</valueName>
         <value>Bhojpur</value>
-      </geocode>
-      <geocode>
-        <valueName>NEPAL_DISTRICT</valueName>
-        <value>Dhankuta</value>
       </geocode>
       <geocode>
         <valueName>NEPAL_DISTRICT</valueName>
@@ -294,18 +282,18 @@
   <info>
     <language>bho</language>
     <category>Geo</category>
-    <event>भूकम्प आ पहिरो खतरा निगरानी (अभ्यास)</event>
+    <event>हिमताल आ नदी किनार निगरानी (अभ्यास)</event>
     <responseType>Monitor</responseType>
     <responseType>Prepare</responseType>
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-12-07T19:13:34+05:45</effective>
-    <expires>2026-12-08T19:13:34+05:45</expires>
+    <effective>2026-12-15T01:02:31+05:45</effective>
+    <expires>2026-12-16T01:02:31+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (सरकारी चेतावनी ना ह)</senderName>
-    <headline>[अभ्यास] भूकम्प आ पहिरो निगरानी: भोजपुर, धनकुटा (+८)</headline>
-    <description>ई खाली अभ्यास संदेश ह, आधिकारिक सरकारी चेतावनी ना ह। त्राय जोखिम जांच में भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिला सब के पहाड़ी इलाका आ हिमताल लगे हाल में भूकम्प दर्ज भइल बा। आधिकारिक जानकारी खातिर राष्ट्रीय भूकम्प मापन केन्द्र आ NDRRMA के सूचना जरूर देखीं।</description>
-    <instruction>भूकम्प के बाद दरार पड़ल पहाड़, चट्टान खसे वाला जगह आ नदी किनार से सुरक्षित दूर रहीं। सड़क आ पुल पार करत समय सावधानी बरतीं। सरकारी सूचना आ आपातकालीन मदद खातिर DHM 1155, NEOC 1149, सशस्त्र पुलिस 1114, पुलिस 100 भा एम्बुलेन्स 102 पर फोन करीं।</instruction>
+    <headline>[अभ्यास] हिमताल आ नदी किनार निगरानी: भोजपुर, खोटाङ (+७)</headline>
+    <description>ई खाली अभ्यास संदेश ह, आधिकारिक सरकारी चेतावनी ना ह। त्राय जांच में भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिला सब के नदी घाटी में हिमताल संवेदनशीलता के संकेत मिलल बा। ई सरकारी चेतावनी ना ह; आधिकारिक जानकारी खातिर DHM आ NDRRMA के सूचना जरूर देखीं।</description>
+    <instruction>नदी किनार आ पुल लगे रहे वाला लोग ऊँच आ सुरक्षित जगह के जानकारी राखीं आ पानी के स्तर पर ध्यान दीं। आधिकारिक सूचना आ आपातकालीन मदद खातिर DHM 1155, NEOC 1149, सशस्त्र पुलिस 1114, पुलिस 100 भा एम्बुलेन्स 102 पर फोन करीं।</instruction>
     <web>https://prazg.github.io/Nepal_TRAYA/</web>
     <contact>Official Nepal Statutory Hotlines: DHM 1155 | NDRRMA/NEOC 1149 | APF Rescue 1114 | Nepal Police 100 | Ambulance 102</contact>
     <parameter>
@@ -326,11 +314,11 @@
     </parameter>
     <parameter>
       <valueName>traya_scenario_id</valueName>
-      <value>SCN-QUAKE-COSEISMIC-ISOLATION</value>
+      <value>SCN-GLOF-INFRA-ISOLATION</value>
     </parameter>
     <parameter>
       <valueName>sms_draft</valueName>
-      <value>[अभ्यास-सरकारी ना ह] भोजपुर, धनकुटा (+८): भूकम्प-पहिरो निगरानी। ढलान आ नदी किनार से दूर रहीं। सूचना: 1155/1149/1114/100/102</value>
+      <value>[अभ्यास-सरकारी ना ह] भोजपुर, खोटाङ (+७): हिमताल-नदी निगरानी। नदी किनार पर सावधान रहीं। सूचना: 1155/1149/1114/100/102</value>
     </parameter>
     <parameter>
       <valueName>sms_segments</valueName>
@@ -338,17 +326,13 @@
     </parameter>
     <parameter>
       <valueName>ivr_duration_sec</valueName>
-      <value>33.7</value>
+      <value>32.3</value>
     </parameter>
     <area>
-      <areaDesc>नेपाल जिल्लाहरू: भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर</areaDesc>
+      <areaDesc>नेपाल जिल्लाहरू: भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर</areaDesc>
       <geocode>
         <valueName>NEPAL_DISTRICT</valueName>
         <value>Bhojpur</value>
-      </geocode>
-      <geocode>
-        <valueName>NEPAL_DISTRICT</valueName>
-        <value>Dhankuta</value>
       </geocode>
       <geocode>
         <valueName>NEPAL_DISTRICT</valueName>
@@ -387,18 +371,18 @@
   <info>
     <language>thr</language>
     <category>Geo</category>
-    <event>भुइँचाल व पहिरो जोखिम निगरानी (अभ्यास)</event>
+    <event>हिमताल व नदी किनार निगरानी (अभ्यास)</event>
     <responseType>Monitor</responseType>
     <responseType>Prepare</responseType>
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-12-07T19:13:34+05:45</effective>
-    <expires>2026-12-08T19:13:34+05:45</expires>
+    <effective>2026-12-15T01:02:31+05:45</effective>
+    <expires>2026-12-16T01:02:31+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (सरकारी चेतावनी नाइ हो)</senderName>
-    <headline>[अभ्यास] भुइँचाल व पहिरो निगरानी: भोजपुर, धनकुटा (+८)</headline>
-    <description>यी केवल अभ्यास सन्देश हो, सरकारी चेतावनी नाइ हो। त्राय जोखिम जाँचमे भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिल्लामनक पहाडी क्षेत्र व हिमताल लग्गे हाल भुइँचाल अभिलेख हुइल बा। सरकारी जानकारीक लाग राष्ट्रिय भूकम्प मापन केन्द्र व NDRRMA के सूचना जरुर हेरू।</description>
-    <instruction>भुइँचाल पाछे चर्कल पहाड, ढुङ्गा खस्ने ठाउँ व नदी किनारसे सुरक्षित दूर रहू। सडक व पुल पार करबेर होसियार रहू। सरकारी जानकारी व आपतकालीन मददक लाग DHM 1155, NEOC 1149, सशस्त्र प्रहरी 1114, प्रहरी 100 वा एम्बुलेन्स 102 मे फोन करू।</instruction>
+    <headline>[अभ्यास] हिमताल व नदी किनार निगरानी: भोजपुर, खोटाङ (+७)</headline>
+    <description>यी केवल अभ्यास सन्देश हो, सरकारी चेतावनी नाइ हो। त्राय जाँचमे भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिल्लामनक नदी करिडोरमे हिमताल संवेदनशीलता सूचक देखल गइल बा। यी सरकारी चेतावनी नाइ हो; सरकारी जानकारीक लाग DHM व NDRRMA के सूचना जरुर हेरू।</description>
+    <instruction>नदी किनार व पुल लग्गे बसैना मनै उच्च सुरक्षित ठाउँ चिन्हके राखू व पानीक बहावमे ध्यान देऊ। सरकारी जानकारी व आपतकालीन मददक लाग DHM 1155, NEOC 1149, सशस्त्र प्रहरी 1114, प्रहरी 100 वा एम्बुलेन्स 102 मे फोन करू।</instruction>
     <web>https://prazg.github.io/Nepal_TRAYA/</web>
     <contact>Official Nepal Statutory Hotlines: DHM 1155 | NDRRMA/NEOC 1149 | APF Rescue 1114 | Nepal Police 100 | Ambulance 102</contact>
     <parameter>
@@ -419,11 +403,11 @@
     </parameter>
     <parameter>
       <valueName>traya_scenario_id</valueName>
-      <value>SCN-QUAKE-COSEISMIC-ISOLATION</value>
+      <value>SCN-GLOF-INFRA-ISOLATION</value>
     </parameter>
     <parameter>
       <valueName>sms_draft</valueName>
-      <value>[अभ्यास-सरकारी नाइ] भोजपुर, धनकुटा (+८): भुइँचाल-पहिरो निगरानी। भिरालो व नदी किनारसे दूर रहू। सूचना: 1155/1149/1114/100/102</value>
+      <value>[अभ्यास-सरकारी नाइ] भोजपुर, खोटाङ (+७): हिमताल-नदी निगरानी। नदी किनारमे होसियार रहू। सूचना: 1155/1149/1114/100/102</value>
     </parameter>
     <parameter>
       <valueName>sms_segments</valueName>
@@ -431,17 +415,13 @@
     </parameter>
     <parameter>
       <valueName>ivr_duration_sec</valueName>
-      <value>31.8</value>
+      <value>33.2</value>
     </parameter>
     <area>
-      <areaDesc>नेपाल जिल्लाहरू: भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर</areaDesc>
+      <areaDesc>नेपाल जिल्लाहरू: भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर</areaDesc>
       <geocode>
         <valueName>NEPAL_DISTRICT</valueName>
         <value>Bhojpur</value>
-      </geocode>
-      <geocode>
-        <valueName>NEPAL_DISTRICT</valueName>
-        <value>Dhankuta</value>
       </geocode>
       <geocode>
         <valueName>NEPAL_DISTRICT</valueName>
@@ -480,18 +460,18 @@
   <info>
     <language>taj</language>
     <category>Geo</category>
-    <event>भूकम्प (सागुल) र पहिरो निगरानी (अभ्यास)</event>
+    <event>हिमताल र स्योङ् (नदी) करिडोर निगरानी (अभ्यास)</event>
     <responseType>Monitor</responseType>
     <responseType>Prepare</responseType>
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-12-07T19:13:34+05:45</effective>
-    <expires>2026-12-08T19:13:34+05:45</expires>
+    <effective>2026-12-15T01:02:31+05:45</effective>
+    <expires>2026-12-16T01:02:31+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (सरकारी चेतावनी आहिन)</senderName>
-    <headline>[अभ्यास] भूकम्प (सागुल) र पहिरो निगरानी: भोजपुर, धनकुटा (+८)</headline>
-    <description>चु अभ्यास सन्देश जेन हिन्ना, सरकारी चेतावनी आहिन। त्राय जोखिम जाँचरि भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिल्लाकादेरि गाङ्ला ग्याम र हिमताल छ्यउरि हाल भूकम्प (सागुल) रेकर्ड ताबा मुला। सरकारी सूचनाला लागि राष्ट्रिय भूकम्प मापन केन्द्र र NDRRMA ला सूचना च्यागो।</description>
-    <instruction>भूकम्प लिच्छा चर्कबा गाङ्, युङ्बा ख्लाबा ग्ला र स्योङ् छ्यउरि था निगो। सडक र साँघु तारिमा होसियार टिगो। सरकारी सूचना र आपतकालीन सहयोगला लागि DHM 1155, NEOC 1149, सशस्त्र प्रहरी 1114, प्रहरी 100 अथवा एम्बुलेन्स 102 रि फोन ल्हागो।</instruction>
+    <headline>[अभ्यास] हिमताल र स्योङ् करिडोर निगरानी: भोजपुर, खोटाङ (+७)</headline>
+    <description>चु अभ्यास सन्देश जेन हिन्ना, सरकारी चेतावनी आहिन। त्राय जाँचरि भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिल्लाकादेला स्योङ् (नदी) करिडोररि हिमताल संवेदनशीलता सूचक म्राङ्बा मुला। चु विस्फोटनला पूर्वानुमान आहिन; सरकारी सूचनाला लागि DHM र NDRRMA ला सूचना च्यागो।</description>
+    <instruction>स्योङ् छ्यउ र साँघु छ्यउरि टिबा म्हिसे नोबा सुरक्षित ग्ला ङोसेसि होसियार टिगो। क्युइ (पानी) ला बहाव फरक म्राङ्मा तुरुन्त माथि निगो। सरकारी सूचना र सहयोगला लागि DHM 1155, NEOC 1149, सशस्त्र प्रहरी 1114, प्रहरी 100 अथवा एम्बुलेन्स 102 रि फोन ल्हागो।</instruction>
     <web>https://prazg.github.io/Nepal_TRAYA/</web>
     <contact>Official Nepal Statutory Hotlines: DHM 1155 | NDRRMA/NEOC 1149 | APF Rescue 1114 | Nepal Police 100 | Ambulance 102</contact>
     <parameter>
@@ -512,11 +492,11 @@
     </parameter>
     <parameter>
       <valueName>traya_scenario_id</valueName>
-      <value>SCN-QUAKE-COSEISMIC-ISOLATION</value>
+      <value>SCN-GLOF-INFRA-ISOLATION</value>
     </parameter>
     <parameter>
       <valueName>sms_draft</valueName>
-      <value>[अभ्यास-सरकारी आहिन] भोजपुर, धनकुटा (+८): भूकम्प-पहिरो निगरानी। भिरालो र स्योङ् छ्यउरि था निगो। सूचना: 1155/1149/1114/100/102</value>
+      <value>[अभ्यास-सरकारी आहिन] भोजपुर, खोटाङ (+७): हिमताल-स्योङ् निगरानी। स्योङ् छ्यउरि होसियार टिगो। सूचना: 1155/1149/1114/100/102</value>
     </parameter>
     <parameter>
       <valueName>sms_segments</valueName>
@@ -527,14 +507,10 @@
       <value>29.5</value>
     </parameter>
     <area>
-      <areaDesc>नेपाल जिल्लाहरू: भोजपुर, धनकुटा, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर</areaDesc>
+      <areaDesc>नेपाल जिल्लाहरू: भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर</areaDesc>
       <geocode>
         <valueName>NEPAL_DISTRICT</valueName>
         <value>Bhojpur</value>
-      </geocode>
-      <geocode>
-        <valueName>NEPAL_DISTRICT</valueName>
-        <value>Dhankuta</value>
       </geocode>
       <geocode>
         <valueName>NEPAL_DISTRICT</valueName>
