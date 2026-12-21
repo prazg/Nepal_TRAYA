@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-  <identifier>urn:traya:cap:exercise:scn-glof-infra-isolation:20261214T191731Z</identifier>
+  <identifier>urn:traya:cap:exercise:scn-glof-infra-isolation:20261221T103602Z</identifier>
   <sender>traya-exercise-sandbox@prazg.github.io</sender>
-  <sent>2026-12-15T01:02:31+05:45</sent>
+  <sent>2026-12-21T16:21:02+05:45</sent>
   <status>Exercise</status>
   <msgType>Alert</msgType>
   <source>Nepal TRĀYA 2.0 (data/cascades.json)</source>
@@ -21,8 +21,8 @@
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-12-15T01:02:31+05:45</effective>
-    <expires>2026-12-16T01:02:31+05:45</expires>
+    <effective>2026-12-21T16:21:02+05:45</effective>
+    <expires>2026-12-22T16:21:02+05:45</expires>
     <senderName>Nepal TRAYA Exercise Sandbox (Not Official Warning)</senderName>
     <headline>[EXERCISE] Glacial Lake Corridor Screening: Bhojpur, Khotang +7</headline>
     <description>EXERCISE DRAFT ONLY (NOT AN OFFICIAL WARNING). TRĀYA screening highlights glacial lake susceptibility with thermal or seismic stress indicators along downstream valleys in Bhojpur, Khotang, Okhaldhunga, Panchthar, Sankhuwasabha, Solukhumbu, Taplejung, Terhathum, Udayapur. Active dynamic GLOF stress watch across Bhojpur, Khotang, Okhaldhunga, Panchthar, Sankhuwasabha, Solukhumbu, Taplejung, Terhathum, Udayapur: 0 warm rain-on-ice priority lake(s) and 6 priority/ice-cored lake(s) within 100 km of M&gt;=4.5 seismicity, with downstream screening exposure of 421 bridges, 165.0 MW hydropower, and 292 potentially isolated settlements. This is a screening watch, not a breach forecast.</description>
@@ -110,8 +110,8 @@
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-12-15T01:02:31+05:45</effective>
-    <expires>2026-12-16T01:02:31+05:45</expires>
+    <effective>2026-12-21T16:21:02+05:45</effective>
+    <expires>2026-12-22T16:21:02+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (आधिकारिक चेतावनी होइन)</senderName>
     <headline>[अभ्यास] हिमताल तथा नदी करिडोर निगरानी: भोजपुर, खोटाङ (+७)</headline>
     <description>यो अभ्यास मस्यौदा मात्र हो, आधिकारिक सरकारी चेतावनी होइन। त्राय स्क्रिनिङले भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर का तल्लो तटीय उपत्यकामा हिमताल संवेदनशीलता र तापीय वा भूकम्पीय चाप देखाएको छ। यो हिमताल विस्फोटनको पूर्वानुमान होइन; आधिकारिक सूचनाका लागि DHM र NDRRMA सँग सम्पर्कमा रहनुहोस्।</description>
@@ -199,8 +199,8 @@
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-12-15T01:02:31+05:45</effective>
-    <expires>2026-12-16T01:02:31+05:45</expires>
+    <effective>2026-12-21T16:21:02+05:45</effective>
+    <expires>2026-12-22T16:21:02+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (आधिकारिक चेतावनी नहि)</senderName>
     <headline>[अभ्यास] हिमताल आ नदी करिडोर निगरानी: भोजपुर, खोटाङ (+७)</headline>
     <description>ई अभ्यास मस्यौदा मात्र अछि, आधिकारिक सरकारी चेतावनी नहि अछि। त्राय स्क्रिनिङ मे भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिला सभक पहाड़ी नदी घाटी मे हिमताल संवेदनशीलता सूचक देखल गेल अछि। ई आधिकारिक बाढ़ि चेतावनी नहि अछि; सरकारी जानकारीक लेल DHM आ NDRRMA केर सूचना अवश्य देखू।</description>
@@ -288,8 +288,8 @@
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-12-15T01:02:31+05:45</effective>
-    <expires>2026-12-16T01:02:31+05:45</expires>
+    <effective>2026-12-21T16:21:02+05:45</effective>
+    <expires>2026-12-22T16:21:02+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (सरकारी चेतावनी ना ह)</senderName>
     <headline>[अभ्यास] हिमताल आ नदी किनार निगरानी: भोजपुर, खोटाङ (+७)</headline>
     <description>ई खाली अभ्यास संदेश ह, आधिकारिक सरकारी चेतावनी ना ह। त्राय जांच में भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिला सब के नदी घाटी में हिमताल संवेदनशीलता के संकेत मिलल बा। ई सरकारी चेतावनी ना ह; आधिकारिक जानकारी खातिर DHM आ NDRRMA के सूचना जरूर देखीं।</description>
@@ -377,8 +377,8 @@
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-12-15T01:02:31+05:45</effective>
-    <expires>2026-12-16T01:02:31+05:45</expires>
+    <effective>2026-12-21T16:21:02+05:45</effective>
+    <expires>2026-12-22T16:21:02+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (सरकारी चेतावनी नाइ हो)</senderName>
     <headline>[अभ्यास] हिमताल व नदी किनार निगरानी: भोजपुर, खोटाङ (+७)</headline>
     <description>यी केवल अभ्यास सन्देश हो, सरकारी चेतावनी नाइ हो। त्राय जाँचमे भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिल्लामनक नदी करिडोरमे हिमताल संवेदनशीलता सूचक देखल गइल बा। यी सरकारी चेतावनी नाइ हो; सरकारी जानकारीक लाग DHM व NDRRMA के सूचना जरुर हेरू।</description>
@@ -466,8 +466,8 @@
     <urgency>Expected</urgency>
     <severity>Moderate</severity>
     <certainty>Possible</certainty>
-    <effective>2026-12-15T01:02:31+05:45</effective>
-    <expires>2026-12-16T01:02:31+05:45</expires>
+    <effective>2026-12-21T16:21:02+05:45</effective>
+    <expires>2026-12-22T16:21:02+05:45</expires>
     <senderName>नेपाल त्राय अभ्यास परीक्षण प्रणाली (सरकारी चेतावनी आहिन)</senderName>
     <headline>[अभ्यास] हिमताल र स्योङ् करिडोर निगरानी: भोजपुर, खोटाङ (+७)</headline>
     <description>चु अभ्यास सन्देश जेन हिन्ना, सरकारी चेतावनी आहिन। त्राय जाँचरि भोजपुर, खोटाङ, ओखलढुङ्गा, पाँचथर, सङ्खुवासभा, सोलुखुम्बु, ताप्लेजुङ, तेह्रथुम, उदयपुर जिल्लाकादेला स्योङ् (नदी) करिडोररि हिमताल संवेदनशीलता सूचक म्राङ्बा मुला। चु विस्फोटनला पूर्वानुमान आहिन; सरकारी सूचनाला लागि DHM र NDRRMA ला सूचना च्यागो।</description>
