@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Nepal TRAYA 2.0: 7-Day Open-Data Multi-Hazard Risk Observatory and Screening Platform"
+message: "If you use Nepal TRAYA, its hazard screening models, or its institutional documentation in your research, please cite this software."
+type: software
+authors:
+  - family-names: "Ghimire"
+    given-names: "Prajwal"
+    orcid: "https://orcid.org/0000-0003-2884-956X"
+    affiliation: "The Francis Crick Institute; King's College London (KCL-BMEIS); King's College Hospital, London; NAAMII Nepal"
+version: "2.0.0"
+date-released: "2026-12-28"
+license: MIT
+repository-code: "https://github.com/prazg/Nepal_TRAYA"
+url: "https://prazg.github.io/Nepal_TRAYA/"
+keywords:
+  - multi-hazard
+  - nepal
+  - early-warning-systems
+  - earthquakes
+  - floods
+  - landslides
+  - glof
+  - hazard-assessment
+  - open-data
+abstract: >-
+  Nepal TRAYA 2.0 is an open-access, 7-day open-data multi-hazard risk
+  observatory and scientific screening platform for Nepal unifying glacial lake
+  outburst flood (GLOF) screening, river discharge forecasts, Himalayan
+  seismicity, national landslide inventories, corridor exposure and hospital
+  isolation analysis, and cascading multi-hazard graphs.
